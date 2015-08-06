@@ -2,7 +2,7 @@ Welcome to the ReactNativeLocalization wiki!
 
 # Testing your localization
 
-Add code to project based on instructions in README. Then drop the following into your App to set the language used by the app at runtime (in this case we're using `de`:
+Add code to project based on instructions in README. Then drop the following into your App to set the language used by the app at runtime (in this case we're using German):
 
 ```objective-c
 [[NSUserDefaults standardUserDefaults] setObject:[NSArray arrayWithObjects:@"de", nil] forKey:@"AppleLanguages"];
