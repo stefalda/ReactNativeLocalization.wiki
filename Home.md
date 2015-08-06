@@ -9,3 +9,7 @@ Add code to project based on instructions in README. Then drop the following int
 ```
 
 The above trick was pulled from [Change the application locale on the fly with iOS internationalization](http://thecodeblog.net/index.php/2015/05/03/change-the-application-locale-on-the-fly-with-ios-internationalization/). For a listing of locales please refer to and help maintain the following gist: https://gist.github.com/jacobbubu/1836273.
+
+# Configuring Xcode to use localizations
+
+In order to list your app as supporting multiple languages Xcode must be made aware of it. Trick Xcode into believing your app is localized by creating a `Localizable.strings` file and adding localizations to your project based as [described on StackOverflow](http://stackoverflow.com/questions/23308261/how-to-localize-my-app-with-xcode-5/23308262#23308262).
