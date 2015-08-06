@@ -13,3 +13,7 @@ The above trick was pulled from [Change the application locale on the fly with i
 # Configuring Xcode to use localizations
 
 In order to list your app as supporting multiple languages Xcode must be made aware of it. Trick Xcode into believing your app is localized by creating a `Localizable.strings` file and adding localizations to your project based as [described on StackOverflow](http://stackoverflow.com/questions/23308261/how-to-localize-my-app-with-xcode-5/23308262#23308262).
+
+# While you're localizing
+
+Consider setting-up automated screenshots to take snaps of your app in various languages for the App Store.
