@@ -16,4 +16,4 @@ In order to list your app as supporting multiple languages Xcode must be made aw
 
 # While you're localizing
 
-Consider setting-up automated screenshots to take snaps of your app in various languages for the App Store.
+Consider setting-up automated screenshots to take snaps of your app in various languages for the App Store. [Stapshot](https://github.com/KrauseFx/snapshot) is just one option for doing so.
