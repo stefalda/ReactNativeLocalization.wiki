@@ -13,6 +13,25 @@ The above trick was pulled from [Change the application locale on the fly with i
 - https://gist.github.com/jacobbubu/1836273
 - http://www.ibabbleon.com/iOS-Language-Codes-ISO-639.html
 
+## Unit testing with Jest
+
+Add `jest-setup.js` to your root project directory with the following code:
+```
+import { NativeModules } from 'react-native'
+NativeModules.ReactLocalization = {
+  language: 'en',
+}
+```
+in your `package.json` add:
+```
+  "jest": {
+    "preset": "react-native",
+    ...
+    "setupFiles": [
+      "./jest-setup.js"
+    ]
+  }
+```
 # Configuring Xcode to use localizations
 
 In order to list your app as supporting multiple languages Xcode must be made aware of it. Trick Xcode into believing your app is localized by creating a `Localizable.strings` file and adding localizations to your project based as [described on StackOverflow](http://stackoverflow.com/questions/23308261/how-to-localize-my-app-with-xcode-5/23308262#23308262). These files can be blank, though it's a good idea to leave a comment as to why or figure out a way to use the strings file with this native module.
